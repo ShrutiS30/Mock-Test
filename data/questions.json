@@ -1,0 +1,14 @@
+[
+  {
+    "subject": "History",
+    "topic": "Modern India",
+    "year": 2022,
+    "exam": "CUET",
+
+    "question": "Who was the first Governor-General of India?",
+    "options": ["Lord Mountbatten", "Warren Hastings", "Lord Dalhousie", "Cornwallis"],
+    "answer": "Warren Hastings",
+
+    "explanation": "According to NCERT, Warren Hastings became the first Governor-General in 1773 under the Regulating Act."
+  }
+]
